@@ -1,0 +1,2 @@
+Los estudiantes y universitarios tiene problemas es sus exámenes ya que tiene problemas con su compresión ya que la mayoría de estos tienen un nivel muy bajo.
+Según unas encuestas que hemos realizado e 56% que gracias a no leer correctamente las preguntas las estos pierden sus exámenes.  
